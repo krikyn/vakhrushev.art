@@ -40,18 +40,7 @@ function openLightbox(card) {
   var painting = card.querySelector('.painting');
   var clone = painting.cloneNode(true);
   clone.style.width = '';
-
-  if (clone.classList.contains('crop')) {
-    // Preserve the design crop: size the box from the viewport, keep aspect-ratio
-    var ar = 1;
-    var arParts = (painting.style.aspectRatio || '1/1').split('/');
-    if (arParts.length === 2) ar = parseFloat(arParts[0]) / parseFloat(arParts[1]);
-    var w = Math.min(window.innerWidth * 0.9, window.innerHeight * 0.8 * ar, 1100);
-    clone.style.width = Math.round(w) + 'px';
-  }
-
-  var img = clone.tagName === 'IMG' ? clone : clone.querySelector('img');
-  img.loading = 'eager';
+  clone.loading = 'eager';
 
   lightboxImage.innerHTML = '';
   lightboxImage.appendChild(clone);
