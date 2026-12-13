@@ -688,14 +688,24 @@ details p a {
   flex-wrap: wrap;
   padding-block: 18px;
 }
-.end .circle {
-  margin-left: auto;
+.copyright {
+  margin-right: auto;
+  text-wrap: pretty;
+}
+.copyright a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: #fff9;
+}
+.copyright a:hover {
+  text-decoration-color: currentColor;
 }
 .end a.textlink {
   font-size: 14px;
 }
 footer {
   background: #303e37;
+  color: var(--paper);
 }
 footer .contact {
   display: grid;
@@ -1162,11 +1172,12 @@ body:has(dialog[open]) {
   }
   .end {
     gap: 12px;
-    font-size: 12px;
+    font-size: 14px;
+  }
+  .copyright {
+    flex-basis: 100%;
   }
   .end .textlink {
-    order: 3;
-    width: 100%;
     justify-content: flex-start;
   }
 }
