@@ -1,297 +1,624 @@
 <!DOCTYPE html>
 <html lang="ru">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Вахрушев К.Э. — художник-импрессионист</title>
-  <meta name="description" content="Персональный сайт художника-импрессиониста Константина Вахрушева. Живопись маслом: пейзажи, морские виды, работы в наличии и на заказ.">
-  <meta property="og:title" content="Вахрушев К.Э. — художник-импрессионист">
-  <meta property="og:description" content="Живопись маслом: пейзажи, морские виды. Работы автора с ценами и контактами.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://konstantinvakhrushev.ru/">
-  <meta property="og:image" content="https://konstantinvakhrushev.ru/assets/hero.jpg">
-  <link rel="canonical" href="https://konstantinvakhrushev.ru/">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎨</text></svg>">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body id="top">
-
-  <header class="site-header">
-    <nav class="site-nav" aria-label="Основная навигация">
-      <a href="#top">Главная</a>
-      <a href="#works">Работы</a>
-      <a href="#about">Об авторе</a>
-      <a href="#contacts">Контакты</a>
-    </nav>
-    <a class="nav-logo" href="https://max.ru/" target="_blank" rel="noopener" aria-label="Мессенджер MAX">
-      <img src="assets/icons/max-logo.svg" alt="MAX" width="32" height="32">
-    </a>
-  </header>
-
-  <main>
-    <section class="hero">
-      <img class="hero-image" src="assets/hero.jpg" alt="Картина Вахрушева К.Э.: горное озеро с деревней на берегу" fetchpriority="high">
-      <div class="hero-text">
-        <h1>Вахрушев Константин Эдуардович</h1>
-        <p class="hero-subtitle">художник импрессионист</p>
-      </div>
-    </section>
-
-    <section class="quote">
-      <div class="container quote-inner">
-        <span class="quote-mark" aria-hidden="true">&ldquo;</span>
-        <p class="quote-text">Автор работает со&nbsp;светом, цветом и&nbsp;тенью как с&nbsp;единой системой, создавая сложные, приглушённые тона и&nbsp;мягкие, &laquo;умные&raquo; тени вместо резкого контраста. Его картины не&nbsp;перетягивают внимание на&nbsp;себя, а&nbsp;деликатно подчёркивают интерьер, становясь его органичной частью. Благодаря продуманной тональной структуре работы особенно выигрышно смотрятся при естественном освещении&nbsp;&mdash; они &laquo;дышат&raquo; и&nbsp;меняются в&nbsp;течение дня, не&nbsp;теряя глубины.<br>Такое искусство не&nbsp;спорит с&nbsp;пространством, а&nbsp;наполняет его смыслом и&nbsp;визуальным комфортом.</p>
-      </div>
-    </section>
-
-    <section class="works" id="works">
-      <div class="container works-header">
-        <h2>Работы автора</h2>
-        <a class="artnow-button" href="https://kv.artnow.ru" target="_blank" rel="noopener">Все работы на&nbsp;ArtNow</a>
-      </div>
-
-      <div class="works-group group-sun">
-        <div class="container">
-          <h3 class="group-title">Все краски солнца</h3>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Вахрушев К.Э. — художник-импрессионист</title>
+    <meta
+      name="description"
+      content="Персональный сайт художника-импрессиониста Константина Вахрушева. Живопись маслом: пейзажи, морские виды, работы в наличии и на заказ."
+    />
+    <meta property="og:title" content="Вахрушев К.Э. — художник-импрессионист" />
+    <meta
+      property="og:description"
+      content="Живопись маслом: пейзажи, морские виды. Работы автора с ценами и контактами."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://konstantinvakhrushev.ru/" />
+    <meta property="og:image" content="https://konstantinvakhrushev.ru/assets/hero.jpg" />
+    <link rel="canonical" href="https://konstantinvakhrushev.ru/" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎨</text></svg>"
+    />
+    <meta name="theme-color" content="#f3f0e9" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/main.js"></script>
+  </head>
+  <body id="top">
+    <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0" aria-hidden="true">
+      <defs>
+        <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></symbol>
+        <symbol id="next" viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7" /></symbol>
+        <symbol id="prev" viewBox="0 0 24 24"><path d="M22 12H3m7-7-7 7 7 7" /></symbol>
+        <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19m-7-7 7 7 7-7" /></symbol>
+        <symbol id="zoom" viewBox="0 0 24 24">
+          <circle cx="10" cy="10" r="7.5" />
+          <path d="m16 16 6 6M7 10h6m-3-3v6" />
+        </symbol>
+        <symbol id="less" viewBox="0 0 24 24">
+          <circle cx="10" cy="10" r="7.5" />
+          <path d="m16 16 6 6M7 10h6" />
+        </symbol>
+        <symbol id="plus" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18" /></symbol>
+        <symbol id="mail" viewBox="0 0 24 24">
+          <rect x="2" y="4.7" width="20" height="14.6" rx="1.6" />
+          <path d="m3 6 9 7 9-7" />
+        </symbol>
+        <symbol id="link" viewBox="0 0 24 24">
+          <path d="m10 14 4-4m-4 0 5-5a3.8 3.8 0 0 1 5.4 5.4l-3.6 3.7m-3-0.1-5 5a3.8 3.8 0 0 1-5.4-5.4L7 10" />
+        </symbol>
+      </defs>
+    </svg>
+    <header class="cover">
+      <div class="wrap">
+        <div class="topbar">
+          <a href="#top" class="logo" aria-label="Константин Вахрушев, в начало">
+            К
+            <span>В</span>
+          </a>
+          <nav class="nav" aria-label="Основная навигация">
+            <a href="#works">Работы</a>
+            <a href="#about">Об авторе</a>
+            <a href="#shows">Выставки</a>
+            <a href="#purchase" class="buy-nav">Как купить</a>
+            <a href="#contacts">Контакты</a>
+          </nav>
+          <a href="mailto:k.vakhrushev@gmail.com" class="textlink">
+            Написать автору
+            <svg aria-hidden="true"><use href="#diagonal" /></svg>
+          </a>
         </div>
-        <div class="carousel" data-carousel>
-          <article class="work-card">
-            <button class="work-frame" type="button" aria-label="Увеличить: Раннее утро на реке">
-              <img class="painting" src="assets/works/work-01.jpg" alt="Раннее утро на реке" loading="lazy" style="width:80.6%">
-              <span class="zoom-icon" aria-hidden="true"><img src="assets/icons/search.svg" alt=""></span>
-            </button>
-            <div class="work-info">
-              <div class="work-text">
-                <h4 class="work-title">Раннее утро на&nbsp;реке</h4>
-                <p class="work-meta">Холст / Масло 50&nbsp;х&nbsp;60, 2026г.</p>
-              </div>
-              <p class="work-price">25&nbsp;000&nbsp;₽</p>
+        <div class="front">
+          <div class="intro">
+            <h1>
+              Константин
+              <span>Вахрушев</span>
+            </h1>
+            <p>Художник-импрессионист из Петербурга</p>
+            <div class="trio" role="group" aria-label="Три картины художника">
+              <button data-work="12" aria-label="Открыть картину «Сад Бенуа. Тени на снегу»">
+                <img
+                  src="assets/works/work-12.jpg"
+                  width="605"
+                  height="410"
+                  alt="Сад Бенуа. Тени на снегу"
+                  fetchpriority="high"
+                />
+              </button>
+              <button data-work="04" aria-label="Открыть картину «На тихой воде»">
+                <img
+                  src="assets/works/work-04.jpg"
+                  width="662"
+                  height="780"
+                  alt="На тихой воде"
+                  fetchpriority="high"
+                />
+              </button>
+              <button data-work="08" aria-label="Открыть картину «Штиль на закате»">
+                <img
+                  src="assets/works/work-08.jpg"
+                  width="734"
+                  height="595"
+                  alt="Штиль на закате"
+                  fetchpriority="high"
+                />
+              </button>
             </div>
-          </article>
-          <article class="work-card">
-            <button class="work-frame" type="button" aria-label="Увеличить: Летняя ночь на севере">
-              <img class="painting" src="assets/works/work-02.jpg" alt="Летняя ночь на севере" loading="lazy" style="width:82%">
-              <span class="zoom-icon" aria-hidden="true"><img src="assets/icons/search.svg" alt=""></span>
-            </button>
-            <div class="work-info">
-              <div class="work-text">
-                <h4 class="work-title">Летняя ночь на&nbsp;севере</h4>
-                <p class="work-meta">Холст / Масло 50&nbsp;х&nbsp;60, 2026г.</p>
-              </div>
-              <p class="work-price">14&nbsp;000&nbsp;₽</p>
-            </div>
-          </article>
-          <article class="work-card">
-            <button class="work-frame" type="button" aria-label="Увеличить: Закат на Ольгинском пруду">
-              <img class="painting" src="assets/works/work-03.jpg" alt="Закат на Ольгинском пруду" loading="lazy" style="width:66.8%">
-              <span class="zoom-icon" aria-hidden="true"><img src="assets/icons/search.svg" alt=""></span>
-            </button>
-            <div class="work-info">
-              <div class="work-text">
-                <h4 class="work-title">Закат на&nbsp;Ольгинском пруду</h4>
-                <p class="work-meta">Холст / Масло 35&nbsp;х&nbsp;50, 2026г.</p>
-              </div>
-              <p class="work-price">14&nbsp;000&nbsp;₽</p>
-            </div>
-          </article>
-          <article class="work-card">
-            <button class="work-frame" type="button" aria-label="Увеличить: На тихой воде">
-              <img class="painting" src="assets/works/work-04.jpg" alt="На тихой воде" loading="lazy" style="width:66.2%">
-              <span class="zoom-icon" aria-hidden="true"><img src="assets/icons/search.svg" alt=""></span>
-            </button>
-            <div class="work-info">
-              <div class="work-text">
-                <h4 class="work-title">На&nbsp;тихой воде</h4>
-                <p class="work-meta">Холст / Масло 60&nbsp;х&nbsp;50, 2025г.</p>
-              </div>
-              <p class="work-price">49&nbsp;000&nbsp;₽</p>
-            </div>
-          </article>
-        </div>
-        <div class="container carousel-nav">
-          <div class="progress"><span class="progress-bar"></span></div>
-          <button class="arrow prev" type="button" aria-label="Назад"><img src="assets/icons/arrow-left.svg" alt=""></button>
-          <button class="arrow next" type="button" aria-label="Вперёд"><img src="assets/icons/arrow-right.svg" alt=""></button>
+            <a class="action" href="#works">
+              Смотреть картины
+              <svg aria-hidden="true"><use href="#down" /></svg>
+            </a>
+          </div>
         </div>
       </div>
-
-      <div class="works-group group-sea">
-        <div class="container">
-          <h3 class="group-title">Морской пейзаж</h3>
+    </header>
+    <main>
+      <section class="gallery wrap" id="works" aria-label="Работы художника">
+        <div class="gallery-head">
+          <h2>Избранные работы</h2>
+          <div class="filters" role="group" aria-label="Серии картин"></div>
         </div>
-        <div class="carousel" data-carousel>
-          <article class="work-card">
-            <button class="work-frame" type="button" aria-label="Увеличить: На рейде">
-              <img class="painting" src="assets/works/work-05.jpg" alt="На рейде" loading="lazy" style="width:88.9%">
-              <span class="zoom-icon" aria-hidden="true"><img src="assets/icons/search.svg" alt=""></span>
-            </button>
-            <div class="work-info">
-              <div class="work-text">
-                <h4 class="work-title">На&nbsp;рейде</h4>
-                <p class="work-meta">Холст / Масло 60&nbsp;х&nbsp;80, 2025г.</p>
+        <div id="collections">
+          <section class="series" data-set="0" aria-label="Все краски солнца">
+            <div class="striphead">
+              <h3>Все краски солнца</h3>
+              <div class="controls">
+                <span class="counter" aria-live="polite">1 / 4</span>
+                <button class="circle" aria-label="Назад, Все краски солнца">
+                  <svg aria-hidden="true"><use href="#prev" /></svg>
+                </button>
+                <button class="circle" aria-label="Вперёд, Все краски солнца">
+                  <svg aria-hidden="true"><use href="#next" /></svg>
+                </button>
               </div>
-              <p class="work-price">49&nbsp;000&nbsp;₽</p>
             </div>
-          </article>
-          <article class="work-card">
-            <button class="work-frame" type="button" aria-label="Увеличить: Предвечерний час">
-              <img class="painting" src="assets/works/work-06.jpg" alt="Предвечерний час" loading="lazy" style="width:70.6%">
-              <span class="zoom-icon" aria-hidden="true"><img src="assets/icons/search.svg" alt=""></span>
-            </button>
-            <div class="work-info">
-              <div class="work-text">
-                <h4 class="work-title">Предвечерний час</h4>
-                <p class="work-meta">Холст / Масло 40&nbsp;х&nbsp;50, 2024г.</p>
+            <div class="grid">
+              <article class="card" data-work="01">
+                <button class="frame" aria-label="Рассмотреть картину «Раннее утро на реке»">
+                  <img alt="Раннее утро на реке" loading="lazy" src="assets/works/work-01.jpg" />
+                  <span class="magnify">
+                    <svg aria-hidden="true"><use href="#zoom" /></svg>
+                  </span>
+                </button>
+                <h3><button>Раннее утро на реке</button></h3>
+                <p class="meta">Холст, масло, 50 × 60 см, 2026</p>
+                <div class="buyline">
+                  <strong>25 000 ₽</strong>
+                  <a
+                    href="mailto:k.vakhrushev@gmail.com"
+                    class="textlink"
+                    aria-label="Уточнить наличие картины «Раннее утро на реке»"
+                  >
+                    Уточнить наличие
+                    <svg aria-hidden="true"><use href="#diagonal" /></svg>
+                  </a>
+                </div>
+              </article>
+              <article class="card" data-work="02">
+                <button class="frame" aria-label="Рассмотреть картину «Летняя ночь на севере»">
+                  <img alt="Летняя ночь на севере" loading="lazy" src="assets/works/work-02.jpg" />
+                  <span class="magnify">
+                    <svg aria-hidden="true"><use href="#zoom" /></svg>
+                  </span>
+                </button>
+                <h3><button>Летняя ночь на севере</button></h3>
+                <p class="meta">Холст, масло, 50 × 60 см, 2026</p>
+                <div class="buyline">
+                  <strong>14 000 ₽</strong>
+                  <a
+                    href="mailto:k.vakhrushev@gmail.com"
+                    class="textlink"
+                    aria-label="Уточнить наличие картины «Летняя ночь на севере»"
+                  >
+                    Уточнить наличие
+                    <svg aria-hidden="true"><use href="#diagonal" /></svg>
+                  </a>
+                </div>
+              </article>
+              <article class="card" data-work="03">
+                <button class="frame" aria-label="Рассмотреть картину «Закат на Ольгинском пруду»">
+                  <img alt="Закат на Ольгинском пруду" loading="lazy" src="assets/works/work-03.jpg" />
+                  <span class="magnify">
+                    <svg aria-hidden="true"><use href="#zoom" /></svg>
+                  </span>
+                </button>
+                <h3><button>Закат на Ольгинском пруду</button></h3>
+                <p class="meta">Холст, масло, 35 × 50 см, 2026</p>
+                <div class="buyline">
+                  <strong>14 000 ₽</strong>
+                  <a
+                    href="mailto:k.vakhrushev@gmail.com"
+                    class="textlink"
+                    aria-label="Уточнить наличие картины «Закат на Ольгинском пруду»"
+                  >
+                    Уточнить наличие
+                    <svg aria-hidden="true"><use href="#diagonal" /></svg>
+                  </a>
+                </div>
+              </article>
+              <article class="card" data-work="04">
+                <button class="frame" aria-label="Рассмотреть картину «На тихой воде»">
+                  <img alt="На тихой воде" loading="lazy" src="assets/works/work-04.jpg" />
+                  <span class="magnify">
+                    <svg aria-hidden="true"><use href="#zoom" /></svg>
+                  </span>
+                </button>
+                <h3><button>На тихой воде</button></h3>
+                <p class="meta">Холст, масло, 60 × 50 см, 2025</p>
+                <div class="buyline">
+                  <strong>49 000 ₽</strong>
+                  <a
+                    href="mailto:k.vakhrushev@gmail.com"
+                    class="textlink"
+                    aria-label="Уточнить наличие картины «На тихой воде»"
+                  >
+                    Уточнить наличие
+                    <svg aria-hidden="true"><use href="#diagonal" /></svg>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </section>
+          <section class="series" data-set="1" aria-label="Морской пейзаж">
+            <div class="striphead">
+              <h3>Морской пейзаж</h3>
+              <div class="controls">
+                <span class="counter" aria-live="polite">1 / 4</span>
+                <button class="circle" aria-label="Назад, Морской пейзаж">
+                  <svg aria-hidden="true"><use href="#prev" /></svg>
+                </button>
+                <button class="circle" aria-label="Вперёд, Морской пейзаж">
+                  <svg aria-hidden="true"><use href="#next" /></svg>
+                </button>
               </div>
-              <p class="work-price">14&nbsp;000&nbsp;₽</p>
             </div>
-          </article>
-          <article class="work-card">
-            <button class="work-frame" type="button" aria-label="Увеличить: Превели">
-              <img class="painting" src="assets/works/work-07.jpg" alt="Превели" loading="lazy" style="width:74.9%">
-              <span class="zoom-icon" aria-hidden="true"><img src="assets/icons/search.svg" alt=""></span>
-            </button>
-            <div class="work-info">
-              <div class="work-text">
-                <h4 class="work-title">Превели</h4>
-                <p class="work-meta">Холст / Масло 30&nbsp;х&nbsp;50, 2024г.</p>
+            <div class="grid">
+              <article class="card" data-work="05">
+                <button class="frame" aria-label="Рассмотреть картину «На рейде»">
+                  <img alt="На рейде" loading="lazy" src="assets/works/work-05.jpg" />
+                  <span class="magnify">
+                    <svg aria-hidden="true"><use href="#zoom" /></svg>
+                  </span>
+                </button>
+                <h3><button>На рейде</button></h3>
+                <p class="meta">Холст, масло, 60 × 80 см, 2025</p>
+                <div class="buyline">
+                  <strong>49 000 ₽</strong>
+                  <a
+                    href="mailto:k.vakhrushev@gmail.com"
+                    class="textlink"
+                    aria-label="Уточнить наличие картины «На рейде»"
+                  >
+                    Уточнить наличие
+                    <svg aria-hidden="true"><use href="#diagonal" /></svg>
+                  </a>
+                </div>
+              </article>
+              <article class="card" data-work="06">
+                <button class="frame" aria-label="Рассмотреть картину «Предвечерний час»">
+                  <img alt="Предвечерний час" loading="lazy" src="assets/works/work-06.jpg" />
+                  <span class="magnify">
+                    <svg aria-hidden="true"><use href="#zoom" /></svg>
+                  </span>
+                </button>
+                <h3><button>Предвечерний час</button></h3>
+                <p class="meta">Холст, масло, 40 × 50 см, 2024</p>
+                <div class="buyline">
+                  <strong>14 000 ₽</strong>
+                  <a
+                    href="mailto:k.vakhrushev@gmail.com"
+                    class="textlink"
+                    aria-label="Уточнить наличие картины «Предвечерний час»"
+                  >
+                    Уточнить наличие
+                    <svg aria-hidden="true"><use href="#diagonal" /></svg>
+                  </a>
+                </div>
+              </article>
+              <article class="card" data-work="07">
+                <button class="frame" aria-label="Рассмотреть картину «Превели»">
+                  <img alt="Превели" loading="lazy" src="assets/works/work-07.jpg" />
+                  <span class="magnify">
+                    <svg aria-hidden="true"><use href="#zoom" /></svg>
+                  </span>
+                </button>
+                <h3><button>Превели</button></h3>
+                <p class="meta">Холст, масло, 30 × 50 см, 2024</p>
+                <div class="buyline">
+                  <strong>28 000 ₽</strong>
+                  <a
+                    href="mailto:k.vakhrushev@gmail.com"
+                    class="textlink"
+                    aria-label="Уточнить наличие картины «Превели»"
+                  >
+                    Уточнить наличие
+                    <svg aria-hidden="true"><use href="#diagonal" /></svg>
+                  </a>
+                </div>
+              </article>
+              <article class="card" data-work="08">
+                <button class="frame" aria-label="Рассмотреть картину «Штиль на закате»">
+                  <img alt="Штиль на закате" loading="lazy" src="assets/works/work-08.jpg" />
+                  <span class="magnify">
+                    <svg aria-hidden="true"><use href="#zoom" /></svg>
+                  </span>
+                </button>
+                <h3><button>Штиль на закате</button></h3>
+                <p class="meta">Холст, масло, 50 × 60 см, 2025</p>
+                <div class="buyline">
+                  <strong>42 000 ₽</strong>
+                  <a
+                    href="mailto:k.vakhrushev@gmail.com"
+                    class="textlink"
+                    aria-label="Уточнить наличие картины «Штиль на закате»"
+                  >
+                    Уточнить наличие
+                    <svg aria-hidden="true"><use href="#diagonal" /></svg>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </section>
+          <section class="series" data-set="2" aria-label="В тишине">
+            <div class="striphead">
+              <h3>В тишине</h3>
+              <div class="controls">
+                <span class="counter" aria-live="polite">1 / 4</span>
+                <button class="circle" aria-label="Назад, В тишине">
+                  <svg aria-hidden="true"><use href="#prev" /></svg>
+                </button>
+                <button class="circle" aria-label="Вперёд, В тишине">
+                  <svg aria-hidden="true"><use href="#next" /></svg>
+                </button>
               </div>
-              <p class="work-price">28&nbsp;000&nbsp;₽</p>
             </div>
-          </article>
-          <article class="work-card">
-            <button class="work-frame" type="button" aria-label="Увеличить: Штиль на закате">
-              <img class="painting" src="assets/works/work-08.jpg" alt="Штиль на закате" loading="lazy" style="width:73.4%">
-              <span class="zoom-icon" aria-hidden="true"><img src="assets/icons/search.svg" alt=""></span>
-            </button>
-            <div class="work-info">
-              <div class="work-text">
-                <h4 class="work-title">Штиль на&nbsp;закате</h4>
-                <p class="work-meta">Холст / Масло 50&nbsp;х&nbsp;60, 2025г.</p>
-              </div>
-              <p class="work-price">42&nbsp;000&nbsp;₽</p>
+            <div class="grid">
+              <article class="card" data-work="09">
+                <button class="frame" aria-label="Рассмотреть картину «Первый лед»">
+                  <img alt="Первый лед" loading="lazy" src="assets/works/work-09.jpg" />
+                  <span class="magnify">
+                    <svg aria-hidden="true"><use href="#zoom" /></svg>
+                  </span>
+                </button>
+                <h3><button>Первый лед</button></h3>
+                <p class="meta">Холст, масло, 30 × 40 см, 2025</p>
+                <div class="buyline">
+                  <strong>24 000 ₽</strong>
+                  <a
+                    href="mailto:k.vakhrushev@gmail.com"
+                    class="textlink"
+                    aria-label="Уточнить наличие картины «Первый лед»"
+                  >
+                    Уточнить наличие
+                    <svg aria-hidden="true"><use href="#diagonal" /></svg>
+                  </a>
+                </div>
+              </article>
+              <article class="card" data-work="10">
+                <button class="frame" aria-label="Рассмотреть картину «Конец сезона»">
+                  <img alt="Конец сезона" loading="lazy" src="assets/works/work-10.jpg" />
+                  <span class="magnify">
+                    <svg aria-hidden="true"><use href="#zoom" /></svg>
+                  </span>
+                </button>
+                <h3><button>Конец сезона</button></h3>
+                <p class="meta">Холст, масло, 32 × 87 см, 2025</p>
+                <div class="buyline">
+                  <strong>19 000 ₽</strong>
+                  <a
+                    href="mailto:k.vakhrushev@gmail.com"
+                    class="textlink"
+                    aria-label="Уточнить наличие картины «Конец сезона»"
+                  >
+                    Уточнить наличие
+                    <svg aria-hidden="true"><use href="#diagonal" /></svg>
+                  </a>
+                </div>
+              </article>
+              <article class="card" data-work="11">
+                <button class="frame" aria-label="Рассмотреть картину «Утро на озере»">
+                  <img alt="Утро на озере" loading="lazy" src="assets/works/work-11.jpg" />
+                  <span class="magnify">
+                    <svg aria-hidden="true"><use href="#zoom" /></svg>
+                  </span>
+                </button>
+                <h3><button>Утро на озере</button></h3>
+                <p class="meta">Холст, масло, 40 × 50 см, 2025</p>
+                <div class="buyline">
+                  <strong>34 000 ₽</strong>
+                  <a
+                    href="mailto:k.vakhrushev@gmail.com"
+                    class="textlink"
+                    aria-label="Уточнить наличие картины «Утро на озере»"
+                  >
+                    Уточнить наличие
+                    <svg aria-hidden="true"><use href="#diagonal" /></svg>
+                  </a>
+                </div>
+              </article>
+              <article class="card" data-work="12">
+                <button class="frame" aria-label="Рассмотреть картину «Сад Бенуа. Тени на снегу»">
+                  <img alt="Сад Бенуа. Тени на снегу" loading="lazy" src="assets/works/work-12.jpg" />
+                  <span class="magnify">
+                    <svg aria-hidden="true"><use href="#zoom" /></svg>
+                  </span>
+                </button>
+                <h3><button>Сад Бенуа. Тени на снегу</button></h3>
+                <p class="meta">Холст, масло, 30 × 50 см, 2025</p>
+                <div class="buyline">
+                  <strong>29 000 ₽</strong>
+                  <a
+                    href="mailto:k.vakhrushev@gmail.com"
+                    class="textlink"
+                    aria-label="Уточнить наличие картины «Сад Бенуа. Тени на снегу»"
+                  >
+                    Уточнить наличие
+                    <svg aria-hidden="true"><use href="#diagonal" /></svg>
+                  </a>
+                </div>
+              </article>
             </div>
-          </article>
+          </section>
         </div>
-        <div class="container carousel-nav">
-          <div class="progress"><span class="progress-bar"></span></div>
-          <button class="arrow prev" type="button" aria-label="Назад"><img src="assets/icons/arrow-left.svg" alt=""></button>
-          <button class="arrow next" type="button" aria-label="Вперёд"><img src="assets/icons/arrow-right.svg" alt=""></button>
+        <div class="more">
+          <a class="textlink" href="https://kv.artnow.ru" target="_blank" rel="noopener">
+            Все работы на ArtNow
+            <svg aria-hidden="true"><use href="#diagonal" /></svg>
+          </a>
+        </div>
+      </section>
+      <section class="profile section" id="about">
+        <div class="wrap bio">
+          <figure>
+            <img src="assets/portrait.jpg" loading="lazy" width="445" alt="Константин Эдуардович Вахрушев" />
+            <figcaption>Константин Эдуардович Вахрушев, 2024</figcaption>
+          </figure>
+          <div>
+            <h2>Об авторе</h2>
+            <p class="lead serif">
+              Розовое небо над рекой, тени на снегу, последний свет на борту лодки. В пейзажах Константина
+              Вахрушева время дня можно узнать по цвету.
+            </p>
+            <p>
+              Константин Вахрушев родился в 1968 году в Мирном Архангельской области. Учился в Пермской
+              художественной школе у художника Николая Александровича Зарубина.
+            </p>
+            <p>
+              В 1985 году впервые приехал в Ленинград. Окончил Военно-космическую академию имени А. Ф. Можайского.
+              Сейчас живёт и работает в Санкт-Петербурге.
+            </p>
+            <a class="textlink" href="#contacts">
+              Связаться с художником
+              <svg aria-hidden="true"><use href="#down" /></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+      <section class="wrap section" id="shows">
+        <div class="shows-top">
+          <div>
+            <h2>Выставки</h2>
+            <a class="textlink" href="mailto:k.vakhrushev@gmail.com?subject=Выставки%20художника">
+              Узнать, где увидеть картины
+              <svg aria-hidden="true"><use href="#diagonal" /></svg>
+            </a>
+          </div>
+          <div class="show-body">
+            <div class="events">
+              <p class="event-date">
+                <time datetime="2026-05">Май</time> — <time datetime="2026-06">июнь 2026</time>
+              </p>
+              <h3>«Мой Петербург»</h3>
+              <p>Библиотека «Удельнинская»<br />Санкт-Петербург, проспект&nbsp;Энгельса,&nbsp;53</p>
+              <p>
+                На выставке можно было увидеть сад Бенуа, Ольгинский пруд и Суздальские озёра
+                на картинах Константина Вахрушева.
+              </p>
+              <a
+                class="textlink"
+                href="https://cbsvib.ru/events/moj-peterburg-3"
+                target="_blank"
+                rel="noopener"
+              >
+                Афиша выставки
+                <svg aria-hidden="true"><use href="#diagonal" /></svg>
+              </a>
+            </div>
+            <a class="gallery-ref" href="https://art-mx.ru/node/7403/" target="_blank" rel="noopener">
+              Работы в «Мансарде художников»
+              <svg aria-hidden="true"><use href="#diagonal" /></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+      <section class="purchase section wrap" id="purchase">
+        <div>
+          <h2>Как приобрести картину</h2>
+          <a class="textlink" href="mailto:k.vakhrushev@gmail.com?subject=Вопрос%20о%20картинах">
+            Задать вопрос
+            <svg aria-hidden="true"><use href="#diagonal" /></svg>
+          </a>
+        </div>
+        <div>
+          <details>
+            <summary>
+              Как узнать, свободна ли работа?
+              <svg aria-hidden="true"><use href="#plus" /></svg>
+            </summary>
+            <p>
+              Откройте картину и нажмите «Спросить о картине». В почтовом приложении появится письмо с названием
+              работы. Дополните его и отправьте, чтобы узнать о наличии и договориться о покупке.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Можно ли заказать картину?
+              <svg aria-hidden="true"><use href="#plus" /></svg>
+            </summary>
+            <p>
+              <a href="mailto:k.vakhrushev@gmail.com?subject=Картина%20на%20заказ">Напишите Константину</a>,
+              какой сюжет и размер вас интересуют. Возможность выполнить заказ, стоимость и сроки можно обсудить
+              напрямую.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Входит ли рама в стоимость?
+              <svg aria-hidden="true"><use href="#plus" /></svg>
+            </summary>
+            <p>
+              Уточните у автора, в каком оформлении продаётся выбранная работа. Укажите в письме название картины
+              и спросите о размере вместе с рамой.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Как обсудить доставку?
+              <svg aria-hidden="true"><use href="#plus" /></svg>
+            </summary>
+            <p>
+              Укажите город и название картины в письме художнику, чтобы обсудить возможные способы передачи,
+              сроки и стоимость.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer id="contacts">
+      <div class="wrap">
+        <div class="contact">
+          <img src="assets/panorama.jpg" width="1440" height="574" alt="Панорама Петербурга" loading="lazy" />
+          <h2>Связаться с художником</h2>
+          <p>Чтобы узнать о наличии картины или обсудить заказ, напишите Константину или позвоните ему.</p>
+          <div class="channels">
+            <a class="action light" href="mailto:k.vakhrushev@gmail.com">
+              <svg aria-hidden="true"><use href="#mail" /></svg>
+              Написать автору
+            </a>
+            <a class="textlink" href="tel:+79033458968">+7 (903) 345-89-68</a>
+            <a class="textlink" href="mailto:k.vakhrushev@gmail.com">k.vakhrushev@gmail.com</a>
+          </div>
+        </div>
+        <div class="end">
+          <span>© Константин Вахрушев</span>
+          <a class="textlink" href="https://kv.artnow.ru" target="_blank" rel="noopener">
+            ArtNow
+            <svg aria-hidden="true"><use href="#diagonal" /></svg>
+          </a>
+          <a href="#top" class="circle" aria-label="Наверх">
+            <svg style="transform: rotate(180deg)" aria-hidden="true"><use href="#down" /></svg>
+          </a>
         </div>
       </div>
-
-      <div class="works-group group-calm">
-        <div class="container">
-          <h3 class="group-title">В&nbsp;тишине</h3>
+    </footer>
+    <dialog id="viewer" aria-labelledby="title">
+      <button id="close" autofocus class="circle" aria-label="Закрыть">
+        <svg style="transform: rotate(45deg)" aria-hidden="true"><use href="#plus" /></svg>
+      </button>
+      <div class="viewer">
+        <div class="stage">
+          <div class="canvas">
+            <img id="painting" alt="" draggable="false" />
+            <button class="retry" hidden>Не удалось загрузить картину. Повторить</button>
+          </div>
+          <div class="toolbar">
+            <div class="controls">
+              <button class="circle" aria-label="Предыдущая картина" id="before">
+                <svg aria-hidden="true"><use href="#prev" /></svg>
+              </button>
+              <span class="counter" id="position"></span>
+              <button class="circle" aria-label="Следующая картина" id="after">
+                <svg aria-hidden="true"><use href="#next" /></svg>
+              </button>
+            </div>
+            <button class="circle" aria-label="Приблизить картину" id="magnify">
+              <svg aria-hidden="true"><use href="#zoom" /></svg>
+            </button>
+          </div>
         </div>
-        <div class="carousel" data-carousel>
-          <article class="work-card">
-            <button class="work-frame" type="button" aria-label="Увеличить: Первый лед">
-              <img class="painting" src="assets/works/work-09.jpg" alt="Первый лед" loading="lazy" style="width:63.6%">
-              <span class="zoom-icon" aria-hidden="true"><img src="assets/icons/search.svg" alt=""></span>
+        <div class="panel">
+          <div aria-live="polite" aria-atomic="true">
+            <h2 id="title"></h2>
+            <p class="meta"></p>
+            <p class="price"></p>
+          </div>
+          <a id="inquire" class="action">
+            Спросить о картине
+            <svg aria-hidden="true"><use href="#mail" /></svg>
+          </a>
+          <a class="textlink contact-mail" href="mailto:k.vakhrushev@gmail.com">k.vakhrushev@gmail.com</a>
+          <a class="textlink" href="tel:+79033458968">+7 (903) 345-89-68</a>
+          <div class="share">
+            <button class="textlink" id="copy">
+              <svg aria-hidden="true"><use href="#link" /></svg>
+              Скопировать ссылку
             </button>
-            <div class="work-info">
-              <div class="work-text">
-                <h4 class="work-title">Первый лед</h4>
-                <p class="work-meta">Холст / Масло 30&nbsp;х&nbsp;40, 2025г.</p>
-              </div>
-              <p class="work-price">24&nbsp;000&nbsp;₽</p>
-            </div>
-          </article>
-          <article class="work-card">
-            <button class="work-frame" type="button" aria-label="Увеличить: Конец сезона">
-              <img class="painting" src="assets/works/work-10.jpg" alt="Конец сезона" loading="lazy" style="width:81.5%">
-              <span class="zoom-icon" aria-hidden="true"><img src="assets/icons/search.svg" alt=""></span>
-            </button>
-            <div class="work-info">
-              <div class="work-text">
-                <h4 class="work-title">Конец сезона</h4>
-                <p class="work-meta">Холст / Масло 32&nbsp;х&nbsp;87, 2025г.</p>
-              </div>
-              <p class="work-price">19&nbsp;000&nbsp;₽</p>
-            </div>
-          </article>
-          <article class="work-card">
-            <button class="work-frame" type="button" aria-label="Увеличить: Утро на озере">
-              <img class="painting" src="assets/works/work-11.jpg" alt="Утро на озере" loading="lazy" style="width:64.2%">
-              <span class="zoom-icon" aria-hidden="true"><img src="assets/icons/search.svg" alt=""></span>
-            </button>
-            <div class="work-info">
-              <div class="work-text">
-                <h4 class="work-title">Утро на&nbsp;озере</h4>
-                <p class="work-meta">Холст / Масло 40&nbsp;х&nbsp;50, 2025г.</p>
-              </div>
-              <p class="work-price">34&nbsp;000&nbsp;₽</p>
-            </div>
-          </article>
-          <article class="work-card">
-            <button class="work-frame" type="button" aria-label="Увеличить: Сад Бенуа. Тени на снегу">
-              <img class="painting" src="assets/works/work-12.jpg" alt="Сад Бенуа. Тени на снегу" loading="lazy" style="width:60.4%">
-              <span class="zoom-icon" aria-hidden="true"><img src="assets/icons/search.svg" alt=""></span>
-            </button>
-            <div class="work-info">
-              <div class="work-text">
-                <h4 class="work-title">Сад Бенуа. Тени на&nbsp;снегу</h4>
-                <p class="work-meta">Холст / Масло 30&nbsp;х&nbsp;50, 2025г.</p>
-              </div>
-              <p class="work-price">29&nbsp;000&nbsp;₽</p>
-            </div>
-          </article>
-        </div>
-        <div class="container carousel-nav">
-          <div class="progress"><span class="progress-bar"></span></div>
-          <button class="arrow prev" type="button" aria-label="Назад"><img src="assets/icons/arrow-left.svg" alt=""></button>
-          <button class="arrow next" type="button" aria-label="Вперёд"><img src="assets/icons/arrow-right.svg" alt=""></button>
+            <input aria-label="Адрес картины" hidden readonly />
+            <p class="note" role="status"></p>
+          </div>
         </div>
       </div>
-    </section>
-
-    <section class="about" id="about">
-      <div class="container about-grid">
-        <figure class="about-portrait">
-          <img src="assets/portrait.jpg" alt="Портрет художника Вахрушева Константина Эдуардовича" loading="lazy">
-          <figcaption>
-            <span>Вахрушев Константин Эдуардович</span>
-            <span>2024г.</span>
-          </figcaption>
-        </figure>
-        <div class="about-text">
-          <h2>Об&nbsp;авторе</h2>
-          <h3>Константин Вахрушев</h3>
-          <p>Родился в&nbsp;1968 году в&nbsp;г.&nbsp;Мирном, Архангельской области.</p>
-          <p>Учился в&nbsp;Пермской художественной школе, преподаватель&nbsp;&mdash; пермский художник Зарубин Николай Александрович.</p>
-          <p>В&nbsp;Ленинград впервые приехал в&nbsp;1985 году. Закончил Военно&#8209;космическую академию имени А.&nbsp;Ф.&nbsp;Можайского.</p>
-          <p>Сейчас живет и&nbsp;работает в&nbsp;Санкт&#8209;Петербурге.</p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="contacts" id="contacts">
-    <img class="contacts-bg" src="assets/panorama.jpg" alt="">
-    <div class="container contacts-content">
-      <h2>Контакты</h2>
-      <div class="contacts-grid">
-        <div class="contacts-list">
-          <p>Почта: <a href="mailto:k.vakhrushev@gmail.com">k.vakhrushev@gmail.com</a></p>
-          <p>Телефон: <a href="tel:+79033458968">+7&nbsp;(903)&nbsp;345&nbsp;89-68</a></p>
-        </div>
-        <p class="contacts-site">Все работы автора: <a href="https://kv.artnow.ru" target="_blank" rel="noopener">kv.artnow.ru</a></p>
-      </div>
-    </div>
-  </footer>
-
-  <div class="lightbox" hidden>
-    <button class="lightbox-close" type="button" aria-label="Закрыть">&times;</button>
-    <figure class="lightbox-body">
-      <div class="lightbox-image"></div>
-      <figcaption class="lightbox-caption"></figcaption>
-    </figure>
-  </div>
-
-  <script src="js/main.js"></script>
-</body>
+    </dialog>
+  </body>
 </html>
