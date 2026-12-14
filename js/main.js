@@ -22,7 +22,9 @@ const works = all('.card').map((card) => {
   const meta = card.querySelector('.meta').textContent.trim();
   const work = {
     id: card.dataset.work,
-    src: image.getAttribute('src'),
+    src: card.dataset.full || image.getAttribute('src'),
+    moulding: image.dataset.moulding,
+    source: card.dataset.source,
     name: image.alt,
     meta,
     year: meta.slice(-4),
@@ -40,10 +42,27 @@ all('.trio button').forEach((button) => connectWork(button, button.dataset.work)
 all('.card button').forEach((button) => connectWork(button, button.closest('.card').dataset.work));
 
 // Фильтры на широком экране и прокрутка серий на телефонах
+const expand = $('#expand');
+const extra = series.filter(section => section.id);
+const extraCount = extra.reduce((n, section) => n + section.querySelectorAll('.card').length, 0);
+let expanded = extra.some(section => '#' + section.id === location.hash);
 function filter(active) {
   all('.filters button').forEach((button, i) => button.setAttribute('aria-pressed', i === active));
-  series.forEach((section, i) => (section.hidden = active !== 0 && active !== i + 1));
+  series.forEach((section, i) => {
+    section.hidden = active ? active !== i + 1 : !expanded && extra.includes(section);
+  });
+  expand.hidden = active !== 0;
+  expand.setAttribute('aria-expanded', expanded);
+  expand.querySelector('span').textContent = expanded ? 'Свернуть' : 'Показать ещё ' + extraCount + ' работ';
 }
+expand.onclick = () => {
+  expanded = !expanded;
+  filter(0);
+  const start = extra[0];
+  if (expanded) start.querySelector('.frame').focus({ preventScroll: true });
+  else if (extra.some(section => '#' + section.id === location.hash)) history.replaceState(null, '', '#works');
+  (expanded ? start : expand).scrollIntoView({ block: expanded ? 'start' : 'center', behavior: reduced.matches ? 'instant' : 'smooth' });
+};
 const labels = ['Все', ...series.map((section) => section.getAttribute('aria-label'))];
 labels.forEach((name, i) => {
   const button = document.createElement('button');
@@ -123,8 +142,11 @@ function pan(nx, ny) {
   const w = canvas.clientWidth,
     h = canvas.clientHeight,
     r = painting.naturalWidth / painting.naturalHeight || 1;
-  const maxX = Math.max(0, (Math.min(painting.clientWidth, painting.clientHeight * r) * 2.25 - w) / 2);
-  const maxY = Math.max(0, (Math.min(painting.clientHeight, painting.clientWidth / r) * 2.25 - h) / 2);
+  const framed = painting.hasAttribute('data-moulding');
+  const width = framed ? painting.offsetWidth : Math.min(painting.clientWidth, painting.clientHeight * r);
+  const height = framed ? painting.offsetHeight : Math.min(painting.clientHeight, painting.clientWidth / r);
+  const maxX = Math.max(0, (width * 2.25 - w) / 2);
+  const maxY = Math.max(0, (height * 2.25 - h) / 2);
   x = Math.max(-maxX, Math.min(nx, maxX));
   y = Math.max(-maxY, Math.min(ny, maxY));
   canvas.style.setProperty('--x', x + 'px');
@@ -156,7 +178,7 @@ canvas.onpointerup = canvas.onpointercancel = () => (drag = null);
 canvas.onclick = (e) => {
   if (ignoreClick || e.target !== canvas) return;
   const r = painting.getBoundingClientRect(),
-    ratio = painting.naturalWidth / painting.naturalHeight || 1;
+    ratio = painting.hasAttribute('data-moulding') ? r.width / r.height : painting.naturalWidth / painting.naturalHeight || 1;
   if (
     !big &&
     (Math.abs(e.clientX - r.left - r.width / 2) > Math.min(r.width, r.height * ratio) / 2 ||
@@ -187,6 +209,11 @@ function render(i) {
   const w = works[i];
   scale(false);
   painting.alt = w.name;
+  if (w.moulding) painting.dataset.moulding = w.moulding;
+  else delete painting.dataset.moulding;
+  $('#source').hidden = !w.source;
+  if (w.source) $('#source').href = w.source;
+  else $('#source').removeAttribute('href');
   painting.src = w.src;
   $('#title').textContent = w.name;
   $('.panel .meta').textContent = w.meta;
@@ -196,7 +223,11 @@ function render(i) {
   $('.contact-mail').href = mail(w);
   $('.note').textContent = '';
   $('.share input').hidden = true;
-  if (!dialog.open) dialog.showModal();
+  if (!dialog.open) {
+    dialog.showModal();
+    // Стрелки листают картины. Первый Tab переводит фокус на крестик.
+    dialog.focus({ preventScroll: true });
+  }
   $('.viewer').scrollTop = 0;
 }
 const route = (i) => '#painting-' + works[i].id;
@@ -251,6 +282,12 @@ function closeWork() {
   hide();
 }
 function sync() {
+  const section = extra.find(s => '#' + s.id === location.hash);
+  if (section && section.hidden) {
+    expanded = true;
+    filter(0);
+    section.scrollIntoView();
+  }
   const i = works.findIndex((_, index) => route(index) === location.hash);
   if (i !== -1) render(i);
   else if (dialog.open) hide();

@@ -22,8 +22,8 @@
       href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎨</text></svg>"
     />
     <meta name="theme-color" content="#f3f0e9" />
-    <link rel="stylesheet" href="css/style.css" />
-    <script defer src="js/main.js"></script>
+    <link rel="stylesheet" href="css/style.css?v=24" />
+    <script defer src="js/main.js?v=24"></script>
   </head>
   <body id="top">
     <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0" aria-hidden="true">
@@ -79,27 +79,27 @@
             <div class="trio" role="group" aria-label="Три картины художника">
               <button data-work="12" aria-label="Открыть картину «Сад Бенуа. Тени на снегу»">
                 <img
-                  src="assets/works/work-12.jpg"
-                  width="605"
-                  height="410"
+                  data-moulding="blue" src="assets/works/preview/work-12.webp"
+                  width="1193"
+                  height="710"
                   alt="Сад Бенуа. Тени на снегу"
                   fetchpriority="high"
                 />
               </button>
               <button data-work="04" aria-label="Открыть картину «На тихой воде»">
                 <img
-                  src="assets/works/work-04.jpg"
-                  width="662"
-                  height="780"
+                  data-moulding="oak" src="assets/works/preview/work-04.webp"
+                  width="1002"
+                  height="1200"
                   alt="На тихой воде"
                   fetchpriority="high"
                 />
               </button>
               <button data-work="08" aria-label="Открыть картину «Штиль на закате»">
                 <img
-                  src="assets/works/work-08.jpg"
-                  width="734"
-                  height="595"
+                  data-moulding="espresso" src="assets/works/preview/work-08.webp"
+                  width="1200"
+                  height="996"
                   alt="Штиль на закате"
                   fetchpriority="high"
                 />
@@ -134,9 +134,9 @@
               </div>
             </div>
             <div class="grid">
-              <article class="card" data-work="01">
+              <article class="card" data-work="01" data-full="assets/works/work-01.png" data-source="https://artnow.ru/ru/artists/3/60262/picture/0/1208976.html">
                 <button class="frame" aria-label="Рассмотреть картину «Раннее утро на реке»">
-                  <img alt="Раннее утро на реке" loading="lazy" src="assets/works/work-01.jpg" />
+                  <img alt="Раннее утро на реке" loading="lazy" data-moulding="ebony" src="assets/works/preview/work-01.webp" />
                   <span class="magnify">
                     <svg aria-hidden="true"><use href="#zoom" /></svg>
                   </span>
@@ -155,9 +155,9 @@
                   </a>
                 </div>
               </article>
-              <article class="card" data-work="02">
+              <article class="card" data-work="02" data-full="assets/works/work-02.png" data-source="https://artnow.ru/ru/artists/3/60262/picture/1/1203811.html">
                 <button class="frame" aria-label="Рассмотреть картину «Летняя ночь на севере»">
-                  <img alt="Летняя ночь на севере" loading="lazy" src="assets/works/work-02.jpg" />
+                  <img alt="Летняя ночь на севере" loading="lazy" data-moulding="oak" src="assets/works/preview/work-02.webp" />
                   <span class="magnify">
                     <svg aria-hidden="true"><use href="#zoom" /></svg>
                   </span>
@@ -197,9 +197,9 @@
                   </a>
                 </div>
               </article>
-              <article class="card" data-work="04">
+              <article class="card" data-work="04" data-full="assets/works/work-04.png" data-source="https://artnow.ru/ru/artists/3/60262/picture/1/1194016.html">
                 <button class="frame" aria-label="Рассмотреть картину «На тихой воде»">
-                  <img alt="На тихой воде" loading="lazy" src="assets/works/work-04.jpg" />
+                  <img alt="На тихой воде" loading="lazy" data-moulding="oak" src="assets/works/preview/work-04.webp" />
                   <span class="magnify">
                     <svg aria-hidden="true"><use href="#zoom" /></svg>
                   </span>
@@ -234,9 +234,9 @@
               </div>
             </div>
             <div class="grid">
-              <article class="card" data-work="05">
+              <article class="card" data-work="05" data-full="assets/works/work-05.png" data-source="https://artnow.ru/ru/artists/3/60262/picture/2/1192471.html">
                 <button class="frame" aria-label="Рассмотреть картину «На рейде»">
-                  <img alt="На рейде" loading="lazy" src="assets/works/work-05.jpg" />
+                  <img alt="На рейде" loading="lazy" data-moulding="ivory" src="assets/works/preview/work-05.webp" />
                   <span class="magnify">
                     <svg aria-hidden="true"><use href="#zoom" /></svg>
                   </span>
@@ -255,9 +255,9 @@
                   </a>
                 </div>
               </article>
-              <article class="card" data-work="06">
+              <article class="card" data-work="06" data-full="assets/works/work-06.png" data-source="https://artnow.ru/ru/artists/3/60262/picture/3/1165079.html">
                 <button class="frame" aria-label="Рассмотреть картину «Предвечерний час»">
-                  <img alt="Предвечерний час" loading="lazy" src="assets/works/work-06.jpg" />
+                  <img alt="Предвечерний час" loading="lazy" data-moulding="slate" src="assets/works/preview/work-06.webp" />
                   <span class="magnify">
                     <svg aria-hidden="true"><use href="#zoom" /></svg>
                   </span>
@@ -276,9 +276,9 @@
                   </a>
                 </div>
               </article>
-              <article class="card" data-work="07">
+              <article class="card" data-work="07" data-full="assets/works/work-07.png" data-source="https://artnow.ru/ru/artists/3/60262/picture/5/1156398.html">
                 <button class="frame" aria-label="Рассмотреть картину «Превели»">
-                  <img alt="Превели" loading="lazy" src="assets/works/work-07.jpg" />
+                  <img alt="Превели" loading="lazy" data-moulding="pearl" src="assets/works/preview/work-07.webp" />
                   <span class="magnify">
                     <svg aria-hidden="true"><use href="#zoom" /></svg>
                   </span>
@@ -297,9 +297,9 @@
                   </a>
                 </div>
               </article>
-              <article class="card" data-work="08">
+              <article class="card" data-work="08" data-full="assets/works/work-08.png" data-source="https://artnow.ru/ru/artists/3/60262/picture/3/1168672.html">
                 <button class="frame" aria-label="Рассмотреть картину «Штиль на закате»">
-                  <img alt="Штиль на закате" loading="lazy" src="assets/works/work-08.jpg" />
+                  <img alt="Штиль на закате" loading="lazy" data-moulding="espresso" src="assets/works/preview/work-08.webp" />
                   <span class="magnify">
                     <svg aria-hidden="true"><use href="#zoom" /></svg>
                   </span>
@@ -334,9 +334,9 @@
               </div>
             </div>
             <div class="grid">
-              <article class="card" data-work="09">
+              <article class="card" data-work="09" data-full="assets/works/work-09.png" data-source="https://artnow.ru/ru/artists/3/60262/picture/1/1197597.html">
                 <button class="frame" aria-label="Рассмотреть картину «Первый лед»">
-                  <img alt="Первый лед" loading="lazy" src="assets/works/work-09.jpg" />
+                  <img alt="Первый лед" loading="lazy" data-moulding="graphite" src="assets/works/preview/work-09.webp" />
                   <span class="magnify">
                     <svg aria-hidden="true"><use href="#zoom" /></svg>
                   </span>
@@ -355,9 +355,9 @@
                   </a>
                 </div>
               </article>
-              <article class="card" data-work="10">
+              <article class="card" data-work="10" data-full="assets/works/work-10.png" data-source="https://artnow.ru/ru/artists/3/60262/picture/3/1178980.html">
                 <button class="frame" aria-label="Рассмотреть картину «Конец сезона»">
-                  <img alt="Конец сезона" loading="lazy" src="assets/works/work-10.jpg" />
+                  <img alt="Конец сезона" loading="lazy" data-moulding="charcoal" src="assets/works/preview/work-10.webp" />
                   <span class="magnify">
                     <svg aria-hidden="true"><use href="#zoom" /></svg>
                   </span>
@@ -376,9 +376,9 @@
                   </a>
                 </div>
               </article>
-              <article class="card" data-work="11">
+              <article class="card" data-work="11" data-full="assets/works/work-11.png" data-source="https://artnow.ru/ru/artists/3/60262/picture/1/1197593.html">
                 <button class="frame" aria-label="Рассмотреть картину «Утро на озере»">
-                  <img alt="Утро на озере" loading="lazy" src="assets/works/work-11.jpg" />
+                  <img alt="Утро на озере" loading="lazy" data-moulding="bronze" src="assets/works/preview/work-11.webp" />
                   <span class="magnify">
                     <svg aria-hidden="true"><use href="#zoom" /></svg>
                   </span>
@@ -397,9 +397,9 @@
                   </a>
                 </div>
               </article>
-              <article class="card" data-work="12">
+              <article class="card" data-work="12" data-full="assets/works/work-12.png" data-source="https://artnow.ru/ru/artists/3/60262/picture/3/1170968.html">
                 <button class="frame" aria-label="Рассмотреть картину «Сад Бенуа. Тени на снегу»">
-                  <img alt="Сад Бенуа. Тени на снегу" loading="lazy" src="assets/works/work-12.jpg" />
+                  <img alt="Сад Бенуа. Тени на снегу" loading="lazy" data-moulding="blue" src="assets/works/preview/work-12.webp" />
                   <span class="magnify">
                     <svg aria-hidden="true"><use href="#zoom" /></svg>
                   </span>
@@ -420,8 +420,312 @@
               </article>
             </div>
           </section>
+          <section class="series" data-set="3" id="new-works" aria-label="Мой Петербург">
+            <div class="striphead">
+              <h3>Мой Петербург</h3>
+              <div class="controls">
+                <span class="counter" aria-live="polite">1 / 4</span>
+                <button class="circle" aria-label="Назад, Мой Петербург">
+                  <svg aria-hidden="true"><use href="#prev" /></svg>
+                </button>
+                <button class="circle" aria-label="Вперёд, Мой Петербург">
+                  <svg aria-hidden="true"><use href="#next" /></svg>
+                </button>
+              </div>
+            </div>
+            <div class="grid">
+              <article class="card" data-work="13" data-full="assets/works/work-13.png" data-source="https://artnow.ru/ru/artists/3/60262/picture/0/1230637.html">
+                <button class="frame" aria-label="Рассмотреть картину «Лето в Петербурге»">
+                  <img data-moulding="slate" alt="Лето в Петербурге" loading="lazy" src="assets/works/preview/work-13.webp" />
+                  <span class="magnify">
+                    <svg aria-hidden="true"><use href="#zoom" /></svg>
+                  </span>
+                </button>
+                <h3><button>Лето в Петербурге</button></h3>
+                <p class="meta">Холст, масло, 30 × 50 см, 2026</p>
+                <div class="buyline">
+                  <strong>39 000 ₽</strong>
+                  <a
+                    href="mailto:k.vakhrushev@gmail.com"
+                    class="textlink"
+                    aria-label="Уточнить наличие картины «Лето в Петербурге»"
+                  >
+                    Уточнить наличие
+                    <svg aria-hidden="true"><use href="#diagonal" /></svg>
+                  </a>
+                </div>
+              </article>
+              <article class="card" data-work="14" data-full="assets/works/work-14.png" data-source="https://artnow.ru/ru/artists/3/60262/picture/0/1211457.html">
+                <button class="frame" aria-label="Рассмотреть картину «На Фонтанке»">
+                  <img data-moulding="oak" alt="На Фонтанке" loading="lazy" src="assets/works/preview/work-14.webp" />
+                  <span class="magnify">
+                    <svg aria-hidden="true"><use href="#zoom" /></svg>
+                  </span>
+                </button>
+                <h3><button>На Фонтанке</button></h3>
+                <p class="meta">Холст, масло, 30 × 50 см, 2026</p>
+                <div class="buyline">
+                  <strong>24 000 ₽</strong>
+                  <a
+                    href="mailto:k.vakhrushev@gmail.com"
+                    class="textlink"
+                    aria-label="Уточнить наличие картины «На Фонтанке»"
+                  >
+                    Уточнить наличие
+                    <svg aria-hidden="true"><use href="#diagonal" /></svg>
+                  </a>
+                </div>
+              </article>
+              <article class="card" data-work="15" data-full="assets/works/work-15.png" data-source="https://artnow.ru/ru/artists/3/60262/picture/0/1221484.html">
+                <button class="frame" aria-label="Рассмотреть картину «Переменчивая погода»">
+                  <img data-moulding="walnut" alt="Переменчивая погода" loading="lazy" src="assets/works/preview/work-15.webp" />
+                  <span class="magnify">
+                    <svg aria-hidden="true"><use href="#zoom" /></svg>
+                  </span>
+                </button>
+                <h3><button>Переменчивая погода</button></h3>
+                <p class="meta">Холст, масло, 45 × 50 см, 2026</p>
+                <div class="buyline">
+                  <strong>24 000 ₽</strong>
+                  <a
+                    href="mailto:k.vakhrushev@gmail.com"
+                    class="textlink"
+                    aria-label="Уточнить наличие картины «Переменчивая погода»"
+                  >
+                    Уточнить наличие
+                    <svg aria-hidden="true"><use href="#diagonal" /></svg>
+                  </a>
+                </div>
+              </article>
+              <article class="card" data-work="16" data-full="assets/works/work-16.png" data-source="https://artnow.ru/ru/artists/3/60262/picture/0/1230640.html">
+                <button class="frame" aria-label="Рассмотреть картину «Под небесным покрывалом»">
+                  <img data-moulding="ebony" alt="Под небесным покрывалом" loading="lazy" src="assets/works/preview/work-16.webp" />
+                  <span class="magnify">
+                    <svg aria-hidden="true"><use href="#zoom" /></svg>
+                  </span>
+                </button>
+                <h3><button>Под небесным покрывалом</button></h3>
+                <p class="meta">Холст, масло, 30 × 50 см, 2026</p>
+                <div class="buyline">
+                  <strong>39 000 ₽</strong>
+                  <a
+                    href="mailto:k.vakhrushev@gmail.com"
+                    class="textlink"
+                    aria-label="Уточнить наличие картины «Под небесным покрывалом»"
+                  >
+                    Уточнить наличие
+                    <svg aria-hidden="true"><use href="#diagonal" /></svg>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </section>
+          <section class="series" data-set="4" id="seasons" aria-label="Времена года">
+            <div class="striphead">
+              <h3>Времена года</h3>
+              <div class="controls">
+                <span class="counter" aria-live="polite">1 / 4</span>
+                <button class="circle" aria-label="Назад, Времена года">
+                  <svg aria-hidden="true"><use href="#prev" /></svg>
+                </button>
+                <button class="circle" aria-label="Вперёд, Времена года">
+                  <svg aria-hidden="true"><use href="#next" /></svg>
+                </button>
+              </div>
+            </div>
+            <div class="grid">
+              <article class="card" data-work="17" data-full="assets/works/work-17.png" data-source="https://artnow.ru/ru/artists/3/60262/picture/0/1211454.html">
+                <button class="frame" aria-label="Рассмотреть картину «Конец зимы»">
+                  <img data-moulding="blue" alt="Конец зимы" loading="lazy" src="assets/works/preview/work-17.webp" />
+                  <span class="magnify">
+                    <svg aria-hidden="true"><use href="#zoom" /></svg>
+                  </span>
+                </button>
+                <h3><button>Конец зимы</button></h3>
+                <p class="meta">Холст, масло, 50 × 70 см, 2026</p>
+                <div class="buyline">
+                  <strong>49 000 ₽</strong>
+                  <a
+                    href="mailto:k.vakhrushev@gmail.com"
+                    class="textlink"
+                    aria-label="Уточнить наличие картины «Конец зимы»"
+                  >
+                    Уточнить наличие
+                    <svg aria-hidden="true"><use href="#diagonal" /></svg>
+                  </a>
+                </div>
+              </article>
+              <article class="card" data-work="18" data-full="assets/works/work-18.png" data-source="https://artnow.ru/ru/artists/3/60262/picture/0/1208981.html">
+                <button class="frame" aria-label="Рассмотреть картину «Весенние лучи»">
+                  <img data-moulding="graphite" alt="Весенние лучи" loading="lazy" src="assets/works/preview/work-18.webp" />
+                  <span class="magnify">
+                    <svg aria-hidden="true"><use href="#zoom" /></svg>
+                  </span>
+                </button>
+                <h3><button>Весенние лучи</button></h3>
+                <p class="meta">Холст, масло, 35 × 50 см, 2026</p>
+                <div class="buyline">
+                  <strong>24 000 ₽</strong>
+                  <a
+                    href="mailto:k.vakhrushev@gmail.com"
+                    class="textlink"
+                    aria-label="Уточнить наличие картины «Весенние лучи»"
+                  >
+                    Уточнить наличие
+                    <svg aria-hidden="true"><use href="#diagonal" /></svg>
+                  </a>
+                </div>
+              </article>
+              <article class="card" data-work="19" data-full="assets/works/work-19.png" data-source="https://artnow.ru/ru/artists/3/60262/picture/4/1156316.html">
+                <button class="frame" aria-label="Рассмотреть картину «Теплый август»">
+                  <img data-moulding="oak" alt="Теплый август" loading="lazy" src="assets/works/preview/work-19.webp" />
+                  <span class="magnify">
+                    <svg aria-hidden="true"><use href="#zoom" /></svg>
+                  </span>
+                </button>
+                <h3><button>Теплый август</button></h3>
+                <p class="meta">Холст на картоне, масло, 30 × 40 см, 2023</p>
+                <div class="buyline">
+                  <strong>12 000 ₽</strong>
+                  <a
+                    href="mailto:k.vakhrushev@gmail.com"
+                    class="textlink"
+                    aria-label="Уточнить наличие картины «Теплый август»"
+                  >
+                    Уточнить наличие
+                    <svg aria-hidden="true"><use href="#diagonal" /></svg>
+                  </a>
+                </div>
+              </article>
+              <article class="card" data-work="20" data-full="assets/works/work-20.png" data-source="https://artnow.ru/ru/artists/3/60262/picture/4/1156264.html">
+                <button class="frame" aria-label="Рассмотреть картину «Осень на Валдае»">
+                  <img data-moulding="walnut" alt="Осень на Валдае" loading="lazy" src="assets/works/preview/work-20.webp" />
+                  <span class="magnify">
+                    <svg aria-hidden="true"><use href="#zoom" /></svg>
+                  </span>
+                </button>
+                <h3><button>Осень на Валдае</button></h3>
+                <p class="meta">Холст на картоне, масло, 30 × 40 см, 2024</p>
+                <div class="buyline">
+                  <strong>12 000 ₽</strong>
+                  <a
+                    href="mailto:k.vakhrushev@gmail.com"
+                    class="textlink"
+                    aria-label="Уточнить наличие картины «Осень на Валдае»"
+                  >
+                    Уточнить наличие
+                    <svg aria-hidden="true"><use href="#diagonal" /></svg>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </section>
+          <section class="series" data-set="5" id="sea" aria-label="У моря">
+            <div class="striphead">
+              <h3>У моря</h3>
+              <div class="controls">
+                <span class="counter" aria-live="polite">1 / 4</span>
+                <button class="circle" aria-label="Назад, У моря">
+                  <svg aria-hidden="true"><use href="#prev" /></svg>
+                </button>
+                <button class="circle" aria-label="Вперёд, У моря">
+                  <svg aria-hidden="true"><use href="#next" /></svg>
+                </button>
+              </div>
+            </div>
+            <div class="grid">
+              <article class="card" data-work="21" data-full="assets/works/work-21.png" data-source="https://artnow.ru/ru/artists/3/60262/picture/0/1230642.html">
+                <button class="frame" aria-label="Рассмотреть картину «На причале в полдень»">
+                  <img data-moulding="ivory" alt="На причале в полдень" loading="lazy" src="assets/works/preview/work-21.webp" />
+                  <span class="magnify">
+                    <svg aria-hidden="true"><use href="#zoom" /></svg>
+                  </span>
+                </button>
+                <h3><button>На причале в полдень</button></h3>
+                <p class="meta">Холст, масло, 45 × 60 см, 2026</p>
+                <div class="buyline">
+                  <strong>39 000 ₽</strong>
+                  <a
+                    href="mailto:k.vakhrushev@gmail.com"
+                    class="textlink"
+                    aria-label="Уточнить наличие картины «На причале в полдень»"
+                  >
+                    Уточнить наличие
+                    <svg aria-hidden="true"><use href="#diagonal" /></svg>
+                  </a>
+                </div>
+              </article>
+              <article class="card" data-work="22" data-full="assets/works/work-22.png" data-source="https://artnow.ru/ru/artists/3/60262/picture/0/1230641.html">
+                <button class="frame" aria-label="Рассмотреть картину «Тихая бухта»">
+                  <img data-moulding="slate" alt="Тихая бухта" loading="lazy" src="assets/works/preview/work-22.webp" />
+                  <span class="magnify">
+                    <svg aria-hidden="true"><use href="#zoom" /></svg>
+                  </span>
+                </button>
+                <h3><button>Тихая бухта</button></h3>
+                <p class="meta">Холст, масло, 45 × 60 см, 2026</p>
+                <div class="buyline">
+                  <strong>39 000 ₽</strong>
+                  <a
+                    href="mailto:k.vakhrushev@gmail.com"
+                    class="textlink"
+                    aria-label="Уточнить наличие картины «Тихая бухта»"
+                  >
+                    Уточнить наличие
+                    <svg aria-hidden="true"><use href="#diagonal" /></svg>
+                  </a>
+                </div>
+              </article>
+              <article class="card" data-work="23" data-full="assets/works/work-23.png" data-source="https://artnow.ru/ru/artists/3/60262/picture/2/1222576.html">
+                <button class="frame" aria-label="Рассмотреть картину «Утро в бухте»">
+                  <img data-moulding="graphite" alt="Утро в бухте" loading="lazy" src="assets/works/preview/work-23.webp" />
+                  <span class="magnify">
+                    <svg aria-hidden="true"><use href="#zoom" /></svg>
+                  </span>
+                </button>
+                <h3><button>Утро в бухте</button></h3>
+                <p class="meta">Холст, масло, 60 × 80 см, 2026</p>
+                <div class="buyline">
+                  <strong>34 000 ₽</strong>
+                  <a
+                    href="mailto:k.vakhrushev@gmail.com"
+                    class="textlink"
+                    aria-label="Уточнить наличие картины «Утро в бухте»"
+                  >
+                    Уточнить наличие
+                    <svg aria-hidden="true"><use href="#diagonal" /></svg>
+                  </a>
+                </div>
+              </article>
+              <article class="card" data-work="24" data-full="assets/works/work-24.png" data-source="https://artnow.ru/ru/artists/3/60262/picture/3/1168215.html">
+                <button class="frame" aria-label="Рассмотреть картину «Черногория»">
+                  <img data-moulding="ebony" alt="Черногория" loading="lazy" src="assets/works/preview/work-24.webp" />
+                  <span class="magnify">
+                    <svg aria-hidden="true"><use href="#zoom" /></svg>
+                  </span>
+                </button>
+                <h3><button>Черногория</button></h3>
+                <p class="meta">Холст на картоне, масло, 40 × 60 см, 2025</p>
+                <div class="buyline">
+                  <strong>24 000 ₽</strong>
+                  <a
+                    href="mailto:k.vakhrushev@gmail.com"
+                    class="textlink"
+                    aria-label="Уточнить наличие картины «Черногория»"
+                  >
+                    Уточнить наличие
+                    <svg aria-hidden="true"><use href="#diagonal" /></svg>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </section>
         </div>
         <div class="more">
+          <button type="button" id="expand" class="action" aria-expanded="false" aria-controls="new-works seasons sea" hidden>
+            <span>Показать ещё 12 работ</span>
+            <svg aria-hidden="true"><use href="#down" /></svg>
+          </button>
           <a class="textlink" href="https://kv.artnow.ru" target="_blank" rel="noopener">
             Все работы на ArtNow
             <svg aria-hidden="true"><use href="#diagonal" /></svg>
@@ -576,8 +880,8 @@
         </div>
       </div>
     </footer>
-    <dialog id="viewer" aria-labelledby="title">
-      <button id="close" autofocus class="circle" aria-label="Закрыть">
+    <dialog id="viewer" aria-labelledby="title" autofocus>
+      <button id="close" class="circle" aria-label="Закрыть">
         <svg style="transform: rotate(45deg)" aria-hidden="true"><use href="#plus" /></svg>
       </button>
       <div class="viewer">
@@ -613,6 +917,7 @@
           </a>
           <a class="textlink contact-mail" href="mailto:k.vakhrushev@gmail.com">k.vakhrushev@gmail.com</a>
           <a class="textlink" href="tel:+79033458968">+7 (903) 345-89-68</a>
+          <a id="source" class="textlink" target="_blank" rel="noopener" hidden>Картина на ArtNow <svg aria-hidden="true"><use href="#diagonal" /></svg></a>
           <div class="share">
             <button class="textlink" id="copy">
               <svg aria-hidden="true"><use href="#link" /></svg>

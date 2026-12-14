@@ -225,10 +225,14 @@ h3 {
   border-radius: 50%;
   flex: none;
 }
-.circle:hover {
+.circle:hover,
+.circle:focus-visible {
   color: white;
   background: var(--olive);
   border-color: var(--olive);
+}
+.circle:focus-visible {
+  outline: none;
 }
 .circle:disabled {
   opacity: 0.38;
@@ -244,7 +248,8 @@ h3 {
 footer .circle {
   border-color: #fff9;
 }
-footer .circle:hover {
+footer .circle:hover,
+footer .circle:focus-visible {
   color: var(--ink);
   background: var(--paper);
   border-color: var(--paper);
@@ -389,11 +394,15 @@ footer .circle:hover {
 }
 .gallery-head {
   align-items: baseline;
+  flex-wrap: wrap;
+  row-gap: 12px;
   margin-bottom: clamp(26px, 2.6vw, 52px);
 }
 .filters {
   display: flex;
+  flex-wrap: wrap;
   gap: clamp(18px, 2.05vw, 40px);
+  row-gap: 2px;
   align-items: center;
   color: var(--muted);
   font-size: 15px;
@@ -427,10 +436,11 @@ footer .circle:hover {
   margin-left: 4px;
   vertical-align: super;
 }
-.series + .series {
+.series:not([hidden]) + .series {
   margin-top: 52px;
 }
 .series {
+  scroll-margin-top: 30px;
   --tone: #ede8dd;
 }
 .series[data-set='1'] {
@@ -439,8 +449,26 @@ footer .circle:hover {
 .series[data-set='2'] {
   --tone: #e2dad3;
 }
+.series[data-set='3'] {
+  --tone: #e0e6e9;
+}
+.series[data-set='4'] {
+  --tone: #e5e6dc;
+}
+.series[data-set='5'] {
+  --tone: #e8e2d7;
+}
 .striphead {
-  display: none;
+  margin-bottom: 18px;
+}
+@media (min-width: 761px) {
+  .striphead .controls {
+    display: none;
+  }
+  .striphead h3 {
+    font-size: clamp(32px, 2.6vw, 46px);
+    font-weight: 500;
+  }
 }
 .grid {
   display: grid;
@@ -535,8 +563,14 @@ footer .circle:hover {
 }
 .more {
   display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
   justify-content: center;
   margin-top: clamp(40px, 4vw, 72px);
+}
+#expand[aria-expanded='true'] svg {
+  transform: rotate(180deg);
 }
 .more .textlink {
   border-bottom: 1px solid currentColor;
@@ -825,8 +859,18 @@ body:has(dialog[open]) {
   background: var(--paper);
   z-index: 2;
 }
-#close:hover {
+#viewer:focus-visible {
+  outline: none;
+}
+#close:hover,
+#close:focus-visible {
   background: var(--olive);
+}
+@media (forced-colors: active) {
+  .circle:focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: -3px;
+  }
 }
 .panel h2 {
   font-size: clamp(40px, 3.65vw, 72px);
@@ -1142,7 +1186,7 @@ body:has(dialog[open]) {
   .grid :focus-visible {
     outline-offset: -3px;
   }
-  .series + .series {
+  .series:not([hidden]) + .series {
     margin-top: 32px;
   }
   .buyline {
@@ -1246,6 +1290,46 @@ body:has(dialog[open]) {
   }
   .panel h2 {
     font-size: 30px;
+  }
+}
+/* Вырезаем только края существующих рам, без центральной части снимка. */
+.canvas, .frame {
+  container-type: size;
+}
+[data-moulding='ebony'] { --wood: url('../assets/works/work-01.jpg') 40; --rail: 4.4; }
+[data-moulding='oak'] { --wood: url('../assets/works/work-02.jpg') 39; --rail: 4.3; }
+[data-moulding='walnut'] { --wood: url('../assets/works/work-03.jpg') 47; --rail: 5.2; }
+[data-moulding='ivory'] { --wood: url('../assets/works/work-05.jpg') 19; --rail: 2.9; }
+[data-moulding='slate'] { --wood: url('../assets/works/work-06.jpg') 37; --rail: 4.4; }
+[data-moulding='graphite'] { --wood: url('../assets/works/work-09.jpg') 28; --rail: 4; }
+[data-moulding='blue'] { --wood: url('../assets/works/work-12.jpg') 44; --rail: 4.9; }
+[data-moulding='pearl'] { --wood: url('../assets/works/work-07.jpg') 53; --rail: 6.1; }
+[data-moulding='espresso'] { --wood: url('../assets/works/work-08.jpg') 16; --rail: 2.1; }
+[data-moulding='charcoal'] { --wood: url('../assets/works/work-10.jpg') 24; --rail: 2.8; }
+[data-moulding='bronze'] { --wood: url('../assets/works/work-11.jpg') 26; --rail: 3.6; }
+.trio button {
+  container-type: inline-size;
+}
+.trio img[data-moulding] {
+  border: calc(var(--rail) * 1cqw) solid transparent;
+  border-image: var(--wood) stretch;
+}
+.frame img[data-moulding], .canvas img[data-moulding] {
+  width: auto;
+  height: auto;
+  max-width: 84%;
+  max-height: 83%;
+  border: calc(var(--rail) * min(1cqw, 1.16cqh)) solid transparent;
+  border-image: var(--wood) stretch;
+}
+.canvas img[data-moulding] {
+  max-width: 86%;
+  max-height: 85%;
+}
+@media (max-width: 900px) {
+  .canvas img[data-moulding] {
+    max-width: 93%;
+    max-height: 78%;
   }
 }
 @media (prefers-reduced-motion: reduce) {
